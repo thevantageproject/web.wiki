@@ -1,9 +1,9 @@
 > [Wiki](Home) ▸ **Projects**
 
 Welcome to the **TVP Projects gallery**!<br>
-Here's a list of completed and ongoing Projects in different communities:
+Here's a list of completed and ongoing projects that we built:
 
-### FOAM
+### FOAMViz
 
 <table>
     <tr valign="top">
